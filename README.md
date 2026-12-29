@@ -48,7 +48,7 @@ _✨ OK-WW「云鸣潮视角锁」插件 · 云鸣潮真实鼠标锁 / 假指针
 > **OK-WW v3.8.4 起「插件」页默认隐藏**
 >
 > v3.8.4 把 `working/config.py` 里的 `'plugin'` 设为 `False`，左侧不再创建 Plugins 页。已安装的插件仍会加载，只是没有图形入口安装/更新。
-> - **v3.8.4 及更新**：按下方「手动安装」解压放入 `working\ok_import\ok_cloud_pointer_lock\` 即可；安装后可直接用插件内的 **「更新插件」** 按钮在线更新。
+> - **v3.8.4 及更新**：按下方「AI Agent 一键安装」或「手动安装」放入 `working\ok_import\ok_cloud_pointer_lock\` 即可；也可通过 [OK-WW 插件工坊](https://github.com/Ryshcyn/ok-plugin-workshop) 一键安装与更新。
 > - **v3.8.3 及更早**（或手动恢复 Plugins 页）：可通过 Plugins 页 **Add from GitHub** / **Add from ZIP** 安装。
 
 ### 懒人方式：AI Agent 一键安装（Antigravity / Claude Code / Cursor / Codex 等）
@@ -61,7 +61,7 @@ _✨ OK-WW「云鸣潮视角锁」插件 · 云鸣潮真实鼠标锁 / 假指针
 2. 检查 OK-WW 是否正在运行，若在运行先提醒我退出（含系统托盘）；
 3. 从 https://github.com/Ryshcyn/ok-cloud-pointer-lock/releases/latest 下载最新的 ok-cloud-pointer-lock-*.zip；
 4. 解压并覆盖安装到 <OK-WW目录>\data\apps\ok-ww\working\ok_import\ok_cloud_pointer_lock\（目录名必须是下划线 ok_cloud_pointer_lock，确保 manifest.json 与 CloudPointerLockTask.py 位于同一层）；
-5. 校验 manifest.json 与核心脚本完整后，提醒我重新启动 OK-WW 生效。
+5. 校验 manifest.json 完整后，提醒我重新启动 OK-WW 生效。
 ```
 
 ### 推荐方式：手动安装（OK-WW v3.8.4+，无需 Plugins 页）
