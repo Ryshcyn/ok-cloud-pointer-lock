@@ -45,9 +45,16 @@ _✨ OK-WW「云鸣潮视角热切换」插件 · 手操转视角 / 后台挂机
 
 ## 💿 安装
 
+### ⭐ 推荐方式：通过 OK-WW 插件工坊一键下载安装
+
+最省心的方式是使用统一管理器 **[OK-WW 插件工坊 (`ok-plugin-workshop`)](https://github.com/Ryshcyn/ok-plugin-workshop)**：
+
+1. 按 [ok-plugin-workshop](https://github.com/Ryshcyn/ok-plugin-workshop) 说明安装插件工坊（支持在线插件商店、GitHub 代理加速、一键更新与侧边栏收纳）。
+2. 打开 OK-WW 左侧 **「插件工坊」→「插件商店」**，找到 **「云鸣潮视角热切换」** 一键下载安装，重启 OK-WW 即生效；后续可直接在插件工坊内统一更新。
+
 > **OK-WW v3.8.4 起「插件」页默认隐藏**
 >
-> - **v3.8.4 及更新**：按下方「AI Agent 一键安装」或「手动安装」放入 `working\ok_import\ok_cloud_pointer_lock\` 即可；也可通过 [OK-WW 插件工坊](https://github.com/Ryshcyn/ok-plugin-workshop) 一键安装与更新。
+> - **v3.8.4 及更新**：推荐通过上方 [OK-WW 插件工坊](https://github.com/Ryshcyn/ok-plugin-workshop) 一键安装，或按下方「AI Agent 一键安装 / 手动安装」放入 `working\ok_import\ok_cloud_pointer_lock\`。
 > - **v3.8.3 及更早**（或手动恢复 Plugins 页）：可通过 Plugins 页 **Add from GitHub** / **Add from ZIP** 安装。
 
 ### 懒人方式：AI Agent 一键安装（Antigravity / Claude Code / Cursor / Codex 等）
@@ -61,7 +68,7 @@ _✨ OK-WW「云鸣潮视角热切换」插件 · 手操转视角 / 后台挂机
 5. 校验 manifest.json 完整后，提醒我重新启动 OK-WW 生效。
 ```
 
-### 推荐方式：手动安装（OK-WW v3.8.4+）
+### 手动安装（OK-WW v3.8.4+）
 
 1. 前往 [Releases](https://github.com/Ryshcyn/ok-cloud-pointer-lock/releases) 下载 `ok-cloud-pointer-lock-<版本>.zip`。
 2. **完全退出** OK-WW（包括系统托盘）。
